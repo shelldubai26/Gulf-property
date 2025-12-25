@@ -1,0 +1,8 @@
+
+{
+  "name": "Gulf Property Payment Tracker",
+  "description": "A sophisticated AI-powered tool for real estate agents to scan, track, and manage client payment schedules using Gemini OCR.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
